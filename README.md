@@ -1,6 +1,6 @@
 # Active-Toggler for SUPER DESKTOP
 
-An **Only IDLE** toggle button in the [SUPER DESKTOP](https://github.com/gladimdim/super-desktop)
+An **IDLE** toggle button in the [SUPER DESKTOP](https://github.com/gladimdim/super-desktop)
 top bar. Turn it **ON** to hide (minimize) every active/working harness and
 leave only harnesses awaiting your input (`IDLE`, `DONE` / finished, question /
 `WAITING`, `ERROR`, `EXITED`) open on screen. Turn it **OFF** to bring all
@@ -8,11 +8,11 @@ harnesses back as they were before.
 
 | OFF (awaiting count badge) | ON (active harnesses minimized) | Settings → Plugins |
 | --- | --- | --- |
-| ![Only IDLE button toggled off showing awaiting harness count](docs/off.png) | ![Only IDLE button toggled on showing active hidden count](docs/on.png) | ![Active-Toggler options in Settings](docs/settings.png) |
+| ![IDLE button toggled off showing awaiting harness count](docs/off.png) | ![IDLE button toggled on showing active hidden count](docs/on.png) | ![Active-Toggler options in Settings](docs/settings.png) |
 
 ## Use it
 
-- **Left-click `Only IDLE` to turn ON**:
+- **Left-click `IDLE` to turn ON**:
   - Records every local harness card's current open/minimized/expanded state.
   - Minimizes all harnesses in active/working/processing states (`working`,
     `active`, `process`, `processing`, `running`, `busy`, `thinking`).
@@ -23,10 +23,10 @@ harnesses back as they were before.
     open, and harnesses where you submit a new prompt automatically tuck out of
     the way once they start working.
   - If you manually click a working card's minimized icon to peek at it, the
-    timer will not slam it shut while you look. **Right-click `Only IDLE`**
+    timer will not slam it shut while you look. **Right-click `IDLE`**
     while ON to re-apply the filter without losing your original pre-toggle
     layout.
-- **Left-click `Only IDLE` again to turn OFF**:
+- **Left-click `IDLE` again to turn OFF**:
   - Restores every harness back to how it was before you toggled ON (including
     re-expanding an expanded card, and showing any new cards opened while ON).
 - **Settings → Plugins → Active-Toggler**:

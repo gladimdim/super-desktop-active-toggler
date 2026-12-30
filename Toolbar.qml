@@ -401,7 +401,7 @@ Rectangle {
         Text {
             id: labelText
             anchors.verticalCenter: parent.verticalCenter
-            text: "Only IDLE"
+            text: "IDLE"
             color: root.ink
             font.family: sd.theme.fontFamily
             font.pixelSize: Math.max(10, Math.min(13, Math.round(root.height * 0.33)))

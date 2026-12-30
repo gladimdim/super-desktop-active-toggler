@@ -4,7 +4,8 @@
     "agents",
     "productivity"
   ],
-  "description": "Top-bar 'Only IDLE' toggle that minimizes active/working harnesses so only harnesses awaiting your input remain open; untoggle to restore all as before.",
+  "description": "Top-bar 'IDLE' toggle that minimizes active/working harnesses so only harnesses awaiting your input remain open; untoggle to restore all as before.",
+  "enabled": true,
   "id": "active-toggler",
   "minHost": "1.6.0",
   "name": "Active-Toggler",
@@ -12,7 +13,7 @@
     {
       "id": "toolbar",
       "qml": "Toolbar.qml",
-      "size": 162,
+      "size": 124,
       "slot": "toolbar.item",
       "tooltip": "Show only harnesses awaiting input (hide active/working) · right-click while ON to re-apply"
     },
@@ -24,5 +25,5 @@
       "title": "Active-Toggler"
     }
   ],
-  "version": "1.0.0"
+  "version": "1.1.0"
 }
