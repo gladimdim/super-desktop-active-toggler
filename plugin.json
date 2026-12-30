@@ -4,7 +4,7 @@
     "agents",
     "productivity"
   ],
-  "description": "Top-bar ALL / IDLE view toggle: shows 'ALL' normally and 'IDLE' when active/working harnesses are minimized so only harnesses awaiting input stay open.",
+  "description": "Top-bar ALL / IDLE view toggle showing live terminal counts ('ALL 5' when showing all, 'IDLE 3/5' when active/working harnesses are minimized).",
   "enabled": true,
   "id": "active-toggler",
   "minHost": "1.6.0",
@@ -13,7 +13,7 @@
     {
       "id": "toolbar",
       "qml": "Toolbar.qml",
-      "size": 124,
+      "size": 126,
       "slot": "toolbar.item",
       "tooltip": "Show only harnesses awaiting input (hide active/working) · right-click while ON to re-apply"
     },
@@ -25,5 +25,5 @@
       "title": "Active-Toggler"
     }
   ],
-  "version": "1.2.0"
+  "version": "1.3.0"
 }

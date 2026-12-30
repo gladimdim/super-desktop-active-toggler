@@ -50,9 +50,9 @@ Rectangle {
 
     readonly property string badgeText: {
         if (root.filterOn) {
-            return root.activeCount > 0 ? ("ON·" + root.activeCount) : "ON"
+            return root.awaitingCount + "/" + root.totalCount
         }
-        return root.totalCount > 0 ? String(root.awaitingCount) : "OFF"
+        return String(root.totalCount)
     }
 
     function reconcileEligibilityChange() {

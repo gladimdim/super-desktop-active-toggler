@@ -1,14 +1,14 @@
 # Active-Toggler for SUPER DESKTOP
 
 An **ALL / IDLE** status toggle in the [SUPER DESKTOP](https://github.com/gladimdim/super-desktop)
-top bar that always displays the **current** view mode:
+top bar that always displays the **current** view mode and terminal count:
 
-- **`ALL`** (filter OFF): all harnesses are shown normally, with a badge counting how many await your input.
-- **`IDLE`** (filter ON): active/working harnesses are minimized so only harnesses awaiting your input (`IDLE`, `DONE` / finished, question / `WAITING`, `ERROR`, `EXITED`) stay open on screen.
+- **`ALL 5`** (filter OFF): all harnesses are shown normally, with the total count of eligible open terminal cards (`5`).
+- **`IDLE 2/5`** (filter ON): active/working harnesses are minimized so only harnesses awaiting your input (`2` out of `5` total — `IDLE`, `DONE` / finished, question / `WAITING`, `ERROR`, `EXITED`) stay open on screen.
 
-| Showing all (`ALL` + awaiting count badge) | Showing only idle (`IDLE` + active hidden badge) | Settings → Plugins |
+| Showing all (`ALL` + total terminals) | Showing only idle (`IDLE` + idle/total ratio) | Settings → Plugins |
 | --- | --- | --- |
-| ![ALL mode toggled off showing awaiting harness count](docs/off.png) | ![IDLE mode toggled on showing active hidden count](docs/on.png) | ![Active-Toggler options in Settings](docs/settings.png) |
+| ![ALL mode toggled off showing total terminal count](docs/off.png) | ![IDLE mode toggled on showing idle over total count](docs/on.png) | ![Active-Toggler options in Settings](docs/settings.png) |
 
 ## Use it
 
@@ -18,7 +18,7 @@ top bar that always displays the **current** view mode:
     `active`, `process`, `processing`, `running`, `busy`, `thinking`).
   - Restores any minimized harnesses that currently await your input (`idle`,
     `finished`, `waiting`, `error`, `exited`).
-  - While ON, the badge shows `ON·<activeCount>`. As agents work in the
+  - While ON, the badge shows `<idle>/<total>` (e.g. `2/5`). As agents work in the
     background, harnesses that finish, hit a question, or fail automatically pop
     open, and harnesses where you submit a new prompt automatically tuck out of
     the way once they start working.
