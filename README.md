@@ -1,18 +1,18 @@
 # Active-Toggler for SUPER DESKTOP
 
-An **IDLE** toggle button in the [SUPER DESKTOP](https://github.com/gladimdim/super-desktop)
-top bar. Turn it **ON** to hide (minimize) every active/working harness and
-leave only harnesses awaiting your input (`IDLE`, `DONE` / finished, question /
-`WAITING`, `ERROR`, `EXITED`) open on screen. Turn it **OFF** to bring all
-harnesses back as they were before.
+An **ALL / IDLE** status toggle in the [SUPER DESKTOP](https://github.com/gladimdim/super-desktop)
+top bar that always displays the **current** view mode:
 
-| OFF (awaiting count badge) | ON (active harnesses minimized) | Settings → Plugins |
+- **`ALL`** (filter OFF): all harnesses are shown normally, with a badge counting how many await your input.
+- **`IDLE`** (filter ON): active/working harnesses are minimized so only harnesses awaiting your input (`IDLE`, `DONE` / finished, question / `WAITING`, `ERROR`, `EXITED`) stay open on screen.
+
+| Showing all (`ALL` + awaiting count badge) | Showing only idle (`IDLE` + active hidden badge) | Settings → Plugins |
 | --- | --- | --- |
-| ![IDLE button toggled off showing awaiting harness count](docs/off.png) | ![IDLE button toggled on showing active hidden count](docs/on.png) | ![Active-Toggler options in Settings](docs/settings.png) |
+| ![ALL mode toggled off showing awaiting harness count](docs/off.png) | ![IDLE mode toggled on showing active hidden count](docs/on.png) | ![Active-Toggler options in Settings](docs/settings.png) |
 
 ## Use it
 
-- **Left-click `IDLE` to turn ON**:
+- **Left-click `ALL` to switch to `IDLE` (turn filter ON)**:
   - Records every local harness card's current open/minimized/expanded state.
   - Minimizes all harnesses in active/working/processing states (`working`,
     `active`, `process`, `processing`, `running`, `busy`, `thinking`).
@@ -26,7 +26,7 @@ harnesses back as they were before.
     timer will not slam it shut while you look. **Right-click `IDLE`**
     while ON to re-apply the filter without losing your original pre-toggle
     layout.
-- **Left-click `IDLE` again to turn OFF**:
+- **Left-click `IDLE` to switch back to `ALL` (turn filter OFF)**:
   - Restores every harness back to how it was before you toggled ON (including
     re-expanding an expanded card, and showing any new cards opened while ON).
 - **Settings → Plugins → Active-Toggler**:

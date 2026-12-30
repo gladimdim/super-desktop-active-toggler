@@ -4,7 +4,7 @@
     "agents",
     "productivity"
   ],
-  "description": "Top-bar 'IDLE' toggle that minimizes active/working harnesses so only harnesses awaiting your input remain open; untoggle to restore all as before.",
+  "description": "Top-bar ALL / IDLE view toggle: shows 'ALL' normally and 'IDLE' when active/working harnesses are minimized so only harnesses awaiting input stay open.",
   "enabled": true,
   "id": "active-toggler",
   "minHost": "1.6.0",
@@ -25,5 +25,5 @@
       "title": "Active-Toggler"
     }
   ],
-  "version": "1.1.0"
+  "version": "1.2.0"
 }

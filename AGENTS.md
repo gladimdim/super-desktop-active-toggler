@@ -10,7 +10,7 @@ and follow its loop:
 2. `super-desktop plugin check active-toggler --json` and fix every error and warning;
 3. `super-desktop plugin snapshot active-toggler --out /tmp/active-toggler.png --json` (add
    `--surface <id>` for each surface), then open the PNG and look at it;
-4. click through it like a user: `snapshot ... --do 'click "IDLE"; expect "ON"'`
+4. click through it like a user: `snapshot ... --do 'click "ALL"; expect "IDLE"; expect "ON"; click "IDLE"; expect "ALL"'`
    for every button and form;
 5. `super-desktop plugin logs active-toggler` for runtime errors.
 
@@ -18,8 +18,8 @@ Keep the plugin id `active-toggler` (it must equal the folder name).
 
 ## What it does
 
-Adds an **IDLE** pill toggle in the top bar (`Toolbar.qml`, surface
-`toolbar`) and an options section in Settings → Plugins (`Settings.qml`,
+Adds an **ALL / IDLE** status pill toggle in the top bar (`Toolbar.qml`, surface
+`toolbar`; shows current mode: `ALL` when showing all harnesses, `IDLE` when showing only idle/awaiting harnesses) and an options section in Settings → Plugins (`Settings.qml`,
 surface `settings`), backed by pure filtering and WCAG theme-contrast helpers
 in `filter.js`.
 
